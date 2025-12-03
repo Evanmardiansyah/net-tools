@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Tools Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1><span class="icon">📡</span> Network Tools</h1>
+            <p>Simple tools for network analysis</p>
+        </header>
+
+        <div class="card">
+            <h2>Public IP Checker</h2>
+            <div class="result-box" id="ip-display">Loading...</div>
+            <button onclick="getPublicIP()">Refresh IP</button>
+        </div>
+
+        <div class="card">
+            <h2>SSID Decoder (Custom)</h2>
+            <p>Convert sesuai rumus: fh=wlan, a=5, 6=9, dll.</p>
+            <input type="text" id="ssidInput" placeholder="Masukkan Kode SSID (misal: fh a6)">
+            <button onclick="convertSSID()">Convert</button>
+            <div class="result-box" id="ssidResult">Hasil akan muncul di sini</div>
+        </div>
+
+        <div class="card">
+            <h2>CIDR to Host Calculator</h2>
+            <input type="number" id="cidrInput" placeholder="Prefix (contoh: 24)" min="1" max="32">
+            <button onclick="calcSubnet()">Hitung</button>
+            <div class="result-box" id="subnetResult">-</div>
+        </div>
+
+        <footer>
+            <p>Hosted on GitHub Pages | Created by You</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
